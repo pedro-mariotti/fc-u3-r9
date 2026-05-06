@@ -1,0 +1,1 @@
+console.log("Serviço de transações iniciado");

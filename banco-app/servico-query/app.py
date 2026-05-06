@@ -1,0 +1,1 @@
+print("Serviço de consultas iniciado")
